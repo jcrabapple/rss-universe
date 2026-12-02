@@ -6,7 +6,14 @@
 <description>New apps, tools, and standards added to the RSS Universe directory.</description>
 <language>en</language>
 <atom:link href="https://toolbox.rss.here.now/feed.xml" rel="self" type="application/rss+xml"/>
-<lastBuildDate>Thu, 26 Nov 2026 13:04:25 -0500</lastBuildDate>
+<lastBuildDate>Wed, 02 Dec 2026 13:05:37 -0500</lastBuildDate>
+<item>
+<title>Added: Headlines, Niewz, rssdirectories.com, rsstodolist.</title>
+<link>https://toolbox.rss.here.now/</link>
+<description>&lt;p&gt;Added: Headlines, Niewz, rssdirectories.com, rsstodolist&lt;/p&gt;&lt;p&gt;&lt;a href="https://toolbox.rss.here.now/"&gt;The RSS Universe&lt;/a&gt; — Add Headlines, Niewz, rssdirectories.com and rsstodolist (issues #39-#42)&lt;/p&gt;</description>
+<pubDate>Wed, 02 Dec 2026 13:05:37 -0500</pubDate>
+<guid isPermaLink="false">184d9a9e9be0874dd68bc05a89225f7f684e6019</guid>
+</item>
 <item>
 <title>Added: RecapOne.</title>
 <link>https://toolbox.rss.here.now/</link>
