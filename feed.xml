@@ -6,7 +6,14 @@
 <description>New apps, tools, and standards added to the RSS Universe directory.</description>
 <language>en</language>
 <atom:link href="https://toolbox.rss.here.now/feed.xml" rel="self" type="application/rss+xml"/>
-<lastBuildDate>Fri, 04 Dec 2026 13:49:25 -0500</lastBuildDate>
+<lastBuildDate>Sat, 05 Dec 2026 09:12:51 -0500</lastBuildDate>
+<item>
+<title>Added: Lede.</title>
+<link>https://toolbox.rss.here.now/</link>
+<description>&lt;p&gt;Added: Lede&lt;/p&gt;&lt;p&gt;&lt;a href="https://toolbox.rss.here.now/"&gt;The RSS Universe&lt;/a&gt; — Add Lede&lt;/p&gt;</description>
+<pubDate>Sat, 05 Dec 2026 09:12:51 -0500</pubDate>
+<guid isPermaLink="false">0413746a7313679620947deffcc86627a51950f7</guid>
+</item>
 <item>
 <title>Added: Hotaru, Pi Durable News Agent.</title>
 <link>https://toolbox.rss.here.now/</link>
