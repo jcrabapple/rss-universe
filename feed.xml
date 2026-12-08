@@ -6,7 +6,14 @@
 <description>New apps, tools, and standards added to the RSS Universe directory.</description>
 <language>en</language>
 <atom:link href="https://toolbox.rss.here.now/feed.xml" rel="self" type="application/rss+xml"/>
-<lastBuildDate>Mon, 07 Dec 2026 13:17:47 -0500</lastBuildDate>
+<lastBuildDate>Tue, 08 Dec 2026 09:10:47 -0500</lastBuildDate>
+<item>
+<title>Added: Feedler.</title>
+<link>https://toolbox.rss.here.now/</link>
+<description>&lt;p&gt;Added: Feedler&lt;/p&gt;&lt;p&gt;&lt;a href="https://toolbox.rss.here.now/"&gt;The RSS Universe&lt;/a&gt; — Add Feedler&lt;/p&gt;</description>
+<pubDate>Tue, 08 Dec 2026 09:10:47 -0500</pubDate>
+<guid isPermaLink="false">84fce5e7082672d61a873a37b03e939722b4d973</guid>
+</item>
 <item>
 <title>Added 10 links.</title>
 <link>https://toolbox.rss.here.now/</link>
