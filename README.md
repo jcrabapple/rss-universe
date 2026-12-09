@@ -8,7 +8,7 @@ Live at: **https://toolbox.rss.here.now/**
 
 A single self-contained `index.html` — no build step, no dependencies, no external assets. Independent field-guide styling with embedded Fira fonts, ruled directory rows, a sticky contents index, and a dark mode toggle (preference persisted in `localStorage`). Font licenses are included in `FONT-LICENSES.txt`.
 
-- **173 apps & tools** across 15 categories: web/hosted readers, self-hosted readers, desktop & mobile readers, podcast readers, feed generation, monitoring & alerts, social cross-posting, search & discovery, standards & formats, dev libraries, browser extensions, curated lists, read-it-later, a Mastodon/fediverse section (cross-listed from the other categories), and communities & forums
+- **177 apps & tools** across 15 categories: web/hosted readers, self-hosted readers, desktop & mobile readers, podcast readers, feed generation, monitoring & alerts, social cross-posting, search & discovery, standards & formats, dev libraries, browser extensions, curated lists, read-it-later, a Mastodon/fediverse section (cross-listed from the other categories), and communities & forums
 - All external links open in new tabs
 - Every candidate link was HTTP-checked during research; dead links were dropped or corrected before publishing
 
