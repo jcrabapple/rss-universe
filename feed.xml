@@ -6,7 +6,14 @@
 <description>New apps, tools, and standards added to the RSS Universe directory.</description>
 <language>en</language>
 <atom:link href="https://toolbox.rss.here.now/feed.xml" rel="self" type="application/rss+xml"/>
-<lastBuildDate>Wed, 09 Dec 2026 13:35:37 -0500</lastBuildDate>
+<lastBuildDate>Thu, 10 Dec 2026 14:06:17 -0500</lastBuildDate>
+<item>
+<title>Added: SpokenFeeds, follow.it.</title>
+<link>https://toolbox.rss.here.now/</link>
+<description>&lt;p&gt;Added: SpokenFeeds, follow.it&lt;/p&gt;&lt;p&gt;&lt;a href="https://toolbox.rss.here.now/"&gt;The RSS Universe&lt;/a&gt; — Add follow.it and SpokenFeeds (#85, #86)&lt;/p&gt;</description>
+<pubDate>Thu, 10 Dec 2026 14:06:17 -0500</pubDate>
+<guid isPermaLink="false">5f403ef7bf93c1e60d927659567ec7c587999e74</guid>
+</item>
 <item>
 <title>Added: Airshow, ArtFeed, Driftpost, Feedbin Subscribe &amp; Save.</title>
 <link>https://toolbox.rss.here.now/</link>
