@@ -6,7 +6,14 @@
 <description>New apps, tools, and standards added to the RSS Universe directory.</description>
 <language>en</language>
 <atom:link href="https://toolbox.rss.here.now/feed.xml" rel="self" type="application/rss+xml"/>
-<lastBuildDate>Thu, 10 Dec 2026 14:06:17 -0500</lastBuildDate>
+<lastBuildDate>Fri, 11 Dec 2026 13:24:03 -0500</lastBuildDate>
+<item>
+<title>Added 6 links.</title>
+<link>https://toolbox.rss.here.now/</link>
+<description>&lt;p&gt;Added 6 links&lt;/p&gt;&lt;p&gt;&lt;a href="https://toolbox.rss.here.now/"&gt;The RSS Universe&lt;/a&gt; — Add Feeds Fun, Muuted, Open Garden, Foragd, go-syndication, Monfil (#87-#91)&lt;/p&gt;</description>
+<pubDate>Fri, 11 Dec 2026 13:24:03 -0500</pubDate>
+<guid isPermaLink="false">446c785298d684b0c08ab203cfdc0bbaafa7ed8e</guid>
+</item>
 <item>
 <title>Added: SpokenFeeds, follow.it.</title>
 <link>https://toolbox.rss.here.now/</link>
