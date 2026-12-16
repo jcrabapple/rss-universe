@@ -6,7 +6,14 @@
 <description>New apps, tools, and standards added to the RSS Universe directory.</description>
 <language>en</language>
 <atom:link href="https://toolbox.rss.here.now/feed.xml" rel="self" type="application/rss+xml"/>
-<lastBuildDate>Sat, 12 Dec 2026 13:11:17 -0500</lastBuildDate>
+<lastBuildDate>Wed, 16 Dec 2026 13:08:58 -0500</lastBuildDate>
+<item>
+<title>Added: TERN.</title>
+<link>https://toolbox.rss.here.now/</link>
+<description>&lt;p&gt;Added: TERN&lt;/p&gt;&lt;p&gt;&lt;a href="https://toolbox.rss.here.now/"&gt;The RSS Universe&lt;/a&gt; — Add TERN (iPhone RSS reader, issue #93)&lt;/p&gt;</description>
+<pubDate>Wed, 16 Dec 2026 13:08:58 -0500</pubDate>
+<guid isPermaLink="false">dda5d3e720ad5f00a54a1dddc9ea788d0a52496e</guid>
+</item>
 <item>
 <title>Added: html2rss, html2rss (Ruby gem).</title>
 <link>https://toolbox.rss.here.now/</link>
