@@ -6,7 +6,14 @@
 <description>New apps, tools, and standards added to the RSS Universe directory.</description>
 <language>en</language>
 <atom:link href="https://toolbox.rss.here.now/feed.xml" rel="self" type="application/rss+xml"/>
-<lastBuildDate>Thu, 24 Dec 2026 14:41:04 -0500</lastBuildDate>
+<lastBuildDate>Sun, 27 Dec 2026 13:13:29 -0500</lastBuildDate>
+<item>
+<title>Added: NeutralWire.</title>
+<link>https://toolbox.rss.here.now/</link>
+<description>&lt;p&gt;Added: NeutralWire&lt;/p&gt;&lt;p&gt;&lt;a href="https://toolbox.rss.here.now/"&gt;The RSS Universe&lt;/a&gt; — Add NeutralWire (issue #99)&lt;/p&gt;</description>
+<pubDate>Sun, 27 Dec 2026 13:13:29 -0500</pubDate>
+<guid isPermaLink="false">74bac40442cdd39faba984361be9105f13e7ef19</guid>
+</item>
 <item>
 <title>Added: Voater.</title>
 <link>https://toolbox.rss.here.now/</link>
