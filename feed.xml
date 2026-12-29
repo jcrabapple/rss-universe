@@ -6,7 +6,14 @@
 <description>New apps, tools, and standards added to the RSS Universe directory.</description>
 <language>en</language>
 <atom:link href="https://toolbox.rss.here.now/feed.xml" rel="self" type="application/rss+xml"/>
-<lastBuildDate>Sun, 27 Dec 2026 13:13:29 -0500</lastBuildDate>
+<lastBuildDate>Tue, 29 Dec 2026 16:25:43 -0500</lastBuildDate>
+<item>
+<title>Added: FeedBro, rss-tools.</title>
+<link>https://toolbox.rss.here.now/</link>
+<description>&lt;p&gt;Added: FeedBro, rss-tools&lt;/p&gt;&lt;p&gt;&lt;a href="https://toolbox.rss.here.now/"&gt;The RSS Universe&lt;/a&gt; — Add FeedBro (feedbro.com) and rss-tools (issues #102, #103)&lt;/p&gt;</description>
+<pubDate>Tue, 29 Dec 2026 16:25:43 -0500</pubDate>
+<guid isPermaLink="false">d7a8f9b4fe167cc8c1a1466a9ae7ba5c17019301</guid>
+</item>
 <item>
 <title>Added: NeutralWire.</title>
 <link>https://toolbox.rss.here.now/</link>
